@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF4E8">
+  <meta name="description" content="Kebijakan Privasi aplikasi Kenyangin: data apa yang diproses, mengapa, bagaimana disimpan, dan hak kamu sebagai pengguna.">
+  <link rel="canonical" href="https://git-int.github.io/kenyangin/">
+  <link rel="icon" href="assets/kenyangin-logo.jpg" type="image/jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Kenyangin">
+  <meta property="og:title" content="Kebijakan Privasi — Kenyangin">
+  <meta property="og:description" content="Makanan diselamatkan, datamu tetap aman. Pelajari data yang diproses Kenyangin dan hak privasimu.">
+  <meta property="og:url" content="https://git-int.github.io/kenyangin/">
+  <meta property="og:image" content="https://git-int.github.io/kenyangin/assets/kenyangin-logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Kebijakan Privasi — Kenyangin</title>
+  <style>
+    :root {
+      --cream: #FFF4E8;
+      --cream-deep: #F9E8D4;
+      --white: #FFFFFF;
+      --primary: #D63F32;
+      --primary-dark: #A92C22;
+      --primary-soft: #FBE1DC;
+      --orange: #FF964E;
+      --orange-soft: #FFE7D2;
+      --ink: #231815;
+      --ink-soft: #4E3B33;
+      --muted: #6F5C51;
+      --line: #EAD8C3;
+      --line-strong: #DCC5AA;
+      --green: #2F7D5B;
+      --green-soft: #DFF2E7;
+      --shadow: 0 18px 50px rgba(98, 56, 33, 0.08);
+      --radius: 22px;
+      --radius-sm: 14px;
+      --content: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 520px at 88% -8%, rgba(255, 150, 78, 0.22), transparent 62%),
+        radial-gradient(760px 420px at -8% 18%, rgba(214, 63, 50, 0.12), transparent 58%),
+        var(--cream);
+      font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    ::selection {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    a {
+      color: var(--primary-dark);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--primary); }
+
+    :focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -80px;
+      z-index: 100;
+      padding: 12px 18px;
+      background: var(--ink);
+      color: var(--white);
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: top 160ms ease;
+    }
+
+    .skip-link:focus { top: 16px; color: var(--white); }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 244, 232, 0.88);
+      border-bottom: 1px solid rgba(220, 197, 170, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .header-inner {
+      max-width: var(--content);
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 19px;
+      flex: 0 0 auto;
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(98, 56, 33, 0.14);
+      background: var(--white);
+    }
+
+    .brand span small {
+      display: block;
+      margin-top: -2px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    .header-nav {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .header-nav a {
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .header-nav a:hover { background: rgba(255, 255, 255, 0.75); color: var(--primary-dark); }
+
+    .header-cta {
+      margin-left: 6px;
+      padding: 9px 15px !important;
+      background: var(--ink);
+      color: var(--white) !important;
+      border-radius: 999px;
+    }
+
+    .header-cta:hover { background: var(--primary) !important; }
+
+    .page {
+      max-width: var(--content);
+      margin: 0 auto;
+      padding: 0 24px 72px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+      gap: 36px;
+      align-items: center;
+      padding: 62px 0 42px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 7px 12px;
+      border: 1px solid rgba(214, 63, 50, 0.24);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--primary-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 0 4px rgba(214, 63, 50, 0.12);
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 720px;
+      font-size: clamp(38px, 5.2vw, 66px);
+      line-height: 1.04;
+      letter-spacing: -0.045em;
+      font-weight: 850;
+    }
+
+    h1 .accent {
+      color: var(--primary);
+      position: relative;
+      white-space: nowrap;
+    }
+
+    h1 .accent::after {
+      content: "";
+      position: absolute;
+      left: 2px;
+      right: 2px;
+      bottom: 0.02em;
+      height: 0.16em;
+      border-radius: 999px;
+      background: var(--orange);
+      opacity: 0.38;
+      z-index: -1;
+    }
+
+    .hero-lead {
+      max-width: 640px;
+      margin: 22px 0 0;
+      color: var(--ink-soft);
+      font-size: clamp(16px, 1.6vw, 18.5px);
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+    }
+
+    .button:hover { transform: translateY(-1px); }
+
+    .button-primary {
+      background: var(--primary);
+      color: var(--white);
+      box-shadow: 0 10px 22px rgba(214, 63, 50, 0.22);
+    }
+
+    .button-primary:hover { background: var(--primary-dark); color: var(--white); }
+
+    .button-ghost {
+      background: rgba(255, 255, 255, 0.68);
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+
+    .button-ghost:hover { background: var(--white); color: var(--primary-dark); }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+
+    .hero-meta span::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .privacy-card {
+      position: relative;
+      padding: 28px;
+      border: 1px solid rgba(234, 216, 195, 0.95);
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .privacy-card::before {
+      content: "";
+      position: absolute;
+      inset: -40% -30% auto auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 150, 78, 0.35), transparent 68%);
+      pointer-events: none;
+    }
+
+    .privacy-card h2 {
+      margin: 0 0 4px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary-dark);
+    }
+
+    .privacy-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .privacy-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .privacy-list li {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr);
+      gap: 11px;
+      align-items: start;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .privacy-list li:first-child { padding-top: 0; border-top: 0; }
+
+    .icon-bubble {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: var(--orange-soft);
+      color: var(--primary-dark);
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .privacy-list strong {
+      display: block;
+      font-size: 13.5px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .privacy-list span {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .quick-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 6px 0 48px;
+    }
+
+    .quick-item {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .quick-item .icon-bubble { flex: 0 0 auto; background: var(--white); border: 1px solid var(--line); }
+
+    .quick-item strong { display: block; font-size: 13.5px; line-height: 1.35; }
+
+    .quick-item p { margin: 3px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 245px minmax(0, 1fr);
+      gap: 42px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 88px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 10.5px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .toc ol {
+      display: grid;
+      gap: 2px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: toc;
+    }
+
+    .toc a {
+      display: grid;
+      grid-template-columns: 22px minmax(0, 1fr);
+      gap: 7px;
+      padding: 7px 8px;
+      border-radius: 8px;
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 12.5px;
+      line-height: 1.4;
+    }
+
+    .toc a::before {
+      counter-increment: toc;
+      content: counter(toc, decimal-leading-zero);
+      color: var(--primary);
+      font-size: 10px;
+      font-weight: 800;
+      padding-top: 2px;
+    }
+
+    .toc a:hover { background: var(--cream-deep); color: var(--primary-dark); }
+
+    .toc .toc-contact {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .toc .toc-contact a { grid-template-columns: 22px minmax(0, 1fr); }
+
+    .toc .toc-contact a::before { content: "→"; color: var(--orange); }
+
+    .content { min-width: 0; }
+
+    .section {
+      padding: 34px 0 30px;
+      border-top: 1px solid var(--line);
+    }
+
+    .section:first-child { padding-top: 0; border-top: 0; }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 16px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+
+    .section h2 {
+      margin: 2px 0 0;
+      font-size: clamp(23px, 3vw, 31px);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      font-weight: 820;
+    }
+
+    .section h3 {
+      margin: 26px 0 8px;
+      font-size: 17px;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+    }
+
+    .section p { margin: 10px 0; color: var(--ink-soft); }
+
+    .section ul, .section ol {
+      margin: 10px 0;
+      padding-left: 22px;
+      color: var(--ink-soft);
+    }
+
+    .section li { margin: 7px 0; }
+
+    .section li::marker { color: var(--primary); }
+
+    .lead { font-size: 17px; color: var(--ink-soft); }
+
+    .callout {
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--orange);
+      border-radius: 12px;
+      background: rgba(255, 231, 210, 0.46);
+      color: var(--ink-soft);
+      font-size: 14px;
+      line-height: 1.62;
+    }
+
+    .callout .callout-icon { font-size: 19px; line-height: 1.2; }
+
+    .callout.green {
+      border-left-color: var(--green);
+      background: rgba(223, 242, 231, 0.55);
+    }
+
+    .callout.red {
+      border-left-color: var(--primary);
+      background: rgba(251, 225, 220, 0.55);
+    }
+
+    .callout strong { color: var(--ink); }
+
+    .table-wrap {
+      margin: 16px 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+
+    caption {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      vertical-align: top;
+      border-top: 1px solid var(--line);
+    }
+
+    thead th {
+      border-top: 0;
+      background: #FFF9F1;
+      color: var(--ink);
+      font-size: 11.5px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    tbody tr:first-child td { border-top: 0; }
+
+    th[scope="row"] {
+      width: 27%;
+      color: var(--ink);
+      font-weight: 750;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--cream-deep);
+      color: var(--ink-soft);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pill.public { background: var(--green-soft); color: #1F5A40; }
+    .pill.private { background: var(--primary-soft); color: var(--primary-dark); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .mini-card {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.66);
+    }
+
+    .mini-card strong { display: block; font-size: 14px; }
+
+    .mini-card p { margin: 4px 0 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+
+    .rights-list {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .rights-list li {
+      position: relative;
+      margin: 0;
+      padding: 12px 14px 12px 40px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.6);
+      font-size: 14px;
+    }
+
+    .rights-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 14px;
+      top: 11px;
+      width: 18px;
+      height: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 900;
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      margin: 18px 0 8px;
+      padding: 26px;
+      border-radius: var(--radius);
+      background: var(--ink);
+      color: #FFF7EE;
+      box-shadow: 0 16px 40px rgba(35, 24, 21, 0.16);
+    }
+
+    .contact-card h3 { margin: 0 0 6px; color: var(--white); font-size: 20px; }
+
+    .contact-card p { margin: 0; color: #DCC9BD; font-size: 13.5px; }
+
+    .contact-card .button {
+      background: var(--orange);
+      color: var(--ink);
+      box-shadow: none;
+    }
+
+    .contact-card .button:hover { background: #FFB57C; color: var(--ink); }
+
+    .contact-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 12px;
+      color: #DCC9BD;
+      font-size: 12.5px;
+    }
+
+    .contact-details a { color: #FFD9B8; }
+
+    .footer {
+      max-width: var(--content);
+      margin: 0 auto;
+      padding: 24px 24px 44px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 22px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; color: var(--ink); }
+
+    .footer-brand img { width: 24px; height: 24px; border-radius: 7px; object-fit: cover; }
+
+    .footer-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: 16px; }
+
+    .footer-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .footer-links a:hover { color: var(--primary-dark); text-decoration: underline; }
+
+    @media (max-width: 940px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 44px; }
+      .privacy-card { max-width: 560px; }
+      .layout { grid-template-columns: 1fr; gap: 8px; }
+      .toc { position: static; margin-bottom: 12px; }
+      .toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .toc .toc-contact { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 720px) {
+      .header-nav a:not(.header-cta) { display: none; }
+      .header-inner { padding: 10px 16px; }
+      .page { padding-left: 16px; padding-right: 16px; }
+      .quick-strip { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .section-head { grid-template-columns: 38px minmax(0, 1fr); gap: 11px; }
+      .section-number { width: 38px; height: 38px; border-radius: 12px; font-size: 11px; }
+      .toc ol { grid-template-columns: 1fr; }
+      .contact-card { grid-template-columns: 1fr; padding: 22px; }
+      .contact-card .button { width: 100%; }
+      .footer { padding-left: 16px; padding-right: 16px; }
+      .footer-links { margin-left: 0; }
+    }
+
+    @media (max-width: 460px) {
+      h1 { font-size: 35px; }
+      .hero { padding-top: 34px; }
+      .hero-actions .button { width: 100%; }
+      .privacy-card { padding: 22px; }
+      .section { padding: 28px 0 24px; }
+      .callout { grid-template-columns: 1fr; }
+      .callout .callout-icon { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 11pt; }
+      .site-header, .hero-actions, .toc, .contact-card .button, .footer-links, .skip-link { display: none !important; }
+      .page { max-width: none; padding: 0; }
+      .hero { display: block; padding: 0 0 18px; }
+      .privacy-card, .quick-item, .mini-card, .callout, .rights-list li { box-shadow: none; background: #fff; }
+      .layout { display: block; }
+      .section { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+      .table-wrap { overflow: visible; }
+      table { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke isi kebijakan</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Kenyangin — kembali ke atas">
+        <img src="assets/kenyangin-logo.jpg" alt="">
+        <span>Kenyangin<small>Kebijakan Privasi</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Navigasi halaman">
+        <a href="#ringkasan">Ringkasan</a>
+        <a href="#data">Data</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#hak">Hak kamu</a>
+        <a class="header-cta" href="#kontak">Hubungi kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Berlaku 1 Desember 2026 · Versi 1.0</p>
+        <h1 id="hero-title">Makanan diselamatkan.<br><span class="accent">Datamu</span> tetap aman.</h1>
+        <p class="hero-lead">
+          Kenyangin menghubungkan konsumen dengan makanan surplus dari toko mitra.
+          Kebijakan ini menjelaskan data apa yang kami proses, mengapa kami memprosesnya,
+          siapa yang dapat mengaksesnya, dan bagaimana kamu mengendalikannya.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#ringkasan">Baca ringkasan →</a>
+          <a class="button button-ghost" href="#kontak">Ajukan permintaan privasi</a>
+        </div>
+        <div class="hero-meta" aria-label="Ringkasan komitmen privasi">
+          <span>Tanpa iklan bertarget</span>
+          <span>Lokasi konsumen tidak disimpan</span>
+          <span>Kata sandi tidak pernah dibaca</span>
+        </div>
+      </div>
+
+      <aside class="privacy-card" aria-labelledby="privacy-card-title">
+        <h2 id="privacy-card-title">Privasi dalam 3 poin</h2>
+        <p>Yang paling penting untuk kamu ketahui.</p>
+        <ul class="privacy-list">
+          <li>
+            <span class="icon-bubble" aria-hidden="true">◎</span>
+            <div>
+              <strong>Hanya data yang dibutuhkan</strong>
+              <span>Akun, pesanan, dan informasi toko. Tidak ada NIK, rekening bank, atau nomor kartu.</span>
+            </div>
+          </li>
+          <li>
+            <span class="icon-bubble" aria-hidden="true">⌖</span>
+            <div>
+              <strong>Jarak dihitung di perangkat</strong>
+              <span>Lokasi konsumen dipakai untuk menghitung jarak ke toko, lalu tidak dikirim ke server kami.</span>
+            </div>
+          </li>
+          <li>
+            <span class="icon-bubble" aria-hidden="true">↺</span>
+            <div>
+              <strong>Kamu tetap memegang kendali</strong>
+              <span>Minta akses, perbaikan, atau penghapusan data kapan saja melalui kontak di halaman ini.</span>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="quick-strip" aria-label="Tiga komitmen utama">
+      <div class="quick-item">
+        <span class="icon-bubble" aria-hidden="true">◐</span>
+        <div>
+          <strong>Tidak menjual data</strong>
+          <p>Kami tidak menjual atau menyewakan data pribadi kepada pengiklan atau pihak ketiga.</p>
+        </div>
+      </div>
+      <div class="quick-item">
+        <span class="icon-bubble" aria-hidden="true">⌁</span>
+        <div>
+          <strong>Akses dibatasi</strong>
+          <p>Konsumen hanya melihat pesanannya, mitra hanya pesanan tokonya, dan admin hanya untuk operasional.</p>
+        </div>
+      </div>
+      <div class="quick-item">
+        <span class="icon-bubble" aria-hidden="true">✉</span>
+        <div>
+          <strong>Transparan soal pihak ketiga</strong>
+          <p>Supabase menjadi penyedia infrastruktur utama kami. Tidak ada jaringan iklan di aplikasi.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">Daftar isi</h2>
+        <ol>
+          <li><a href="#ringkasan">Siapa kami &amp; ruang lingkup</a></li>
+          <li><a href="#data">Data yang kami kumpulkan</a></li>
+          <li><a href="#penggunaan">Cara kami menggunakan data</a></li>
+          <li><a href="#dasar">Dasar pemrosesan</a></li>
+          <li><a href="#lokasi">Lokasi dan jarak toko</a></li>
+          <li><a href="#kamera">Kamera, foto &amp; QR</a></li>
+          <li><a href="#pembayaran">Pembayaran</a></li>
+          <li><a href="#berbagi">Berbagi data</a></li>
+          <li><a href="#keamanan">Penyimpanan &amp; keamanan</a></li>
+          <li><a href="#hak">Hak kamu</a></li>
+          <li><a href="#anak">Anak &amp; perubahan kebijakan</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ol>
+        <div class="toc-contact">
+          <a href="#kontak">Ada pertanyaan? Hubungi kami</a>
+        </div>
+      </nav>
+
+      <article class="content">
+        <section class="section" id="ringkasan" aria-labelledby="ringkasan-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">01</span>
+            <h2 id="ringkasan-title">Siapa kami &amp; ruang lingkup</h2>
+          </div>
+          <p class="lead">
+            Kenyangin (“Kenyangin”, “kami”) mengelola aplikasi mobile Kenyangin, halaman
+            kebijakan ini, dan layanan terkait untuk menyelamatkan makanan surplus.
+            Dalam kebijakan ini, “kamu” berarti konsumen, mitra toko, atau admin yang
+            menggunakan layanan.
+          </p>
+          <p>
+            Kebijakan ini berlaku untuk data pribadi yang kami proses melalui aplikasi
+            Android Kenyangin versi 1.0.0 dan halaman web ini. Kebijakan ini tidak berlaku
+            untuk layanan pihak ketiga yang kamu buka dari aplikasi—misalnya aplikasi peta
+            atau aplikasi pembayaran—yang memiliki kebijakan privasi sendiri.
+          </p>
+          <div class="callout green">
+            <span class="callout-icon" aria-hidden="true">✓</span>
+            <div>
+              <strong>Dengan menggunakan Kenyangin, kamu menyetujui praktik dalam kebijakan ini.</strong>
+              Jika kamu tidak setuju, mohon jangan membuat akun atau menggunakan layanan.
+              Kamu tetap dapat menghubungi kami untuk menanyakan pilihan yang tersedia.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="data" aria-labelledby="data-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">02</span>
+            <h2 id="data-title">Data yang kami kumpulkan</h2>
+          </div>
+          <p>
+            Kami mengumpulkan data yang kamu berikan saat mendaftar, melengkapi profil,
+            memesan, atau mengelola toko—serta data yang terbentuk dari penggunaan layanan.
+            Tabel berikut merangkumnya.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Kategori data pribadi yang diproses Kenyangin</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Kategori</th>
+                  <th scope="col">Contoh data</th>
+                  <th scope="col">Sumber</th>
+                  <th scope="col">Sifat</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Identitas akun</th>
+                  <td>Nama, alamat email, nomor HP, peran akun (konsumen/mitra/admin), ID pengguna, status verifikasi email.</td>
+                  <td>Kamu, saat mendaftar atau memperbarui profil.</td>
+                  <td><span class="pill private">Diperlukan</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Profil toko</th>
+                  <td>Nama toko, alamat, nomor WhatsApp, jam buka dan tutup, koordinat lokasi (latitude/longitude), status buka/tutup.</td>
+                  <td>Mitra toko melalui formulir profil dan dialog koordinat.</td>
+                  <td><span class="pill public">Sebagian publik</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Katalog produk</th>
+                  <td>Nama dan deskripsi produk, kategori, harga asli dan harga surplus, stok, batas konsumsi, batas pengambilan, foto produk.</td>
+                  <td>Mitra toko; admin juga dapat mengelola katalog.</td>
+                  <td><span class="pill public">Publik</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Pesanan</th>
+                  <td>Nomor pesanan, produk dan jumlah, harga satuan, total, tanggal pesan, batas/waktu pengambilan, status pesanan, metode dan status pembayaran, token QR.</td>
+                  <td>Terbentuk saat kamu memesan; diperbarui oleh mitra atau admin.</td>
+                  <td><span class="pill private">Terbatas</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Favorit</th>
+                  <td>Daftar produk yang kamu simpan sebagai favorit.</td>
+                  <td>Kamu, dari halaman produk.</td>
+                  <td><span class="pill private">Pribadi</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokasi perangkat</th>
+                  <td>Koordinat presisi atau perkiraan dari GPS/jaringan, hanya jika izin lokasi diberikan.</td>
+                  <td>Perangkatmu, setelah kamu memberi izin.</td>
+                  <td><span class="pill">Tidak disimpan</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kamera &amp; foto</th>
+                  <td>Bingkai kamera saat memindai QR; foto produk yang dipilih mitra dari kamera atau galeri.</td>
+                  <td>Perangkatmu; foto produk diunggah oleh mitra.</td>
+                  <td><span class="pill">Sesuai tindakan</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Data teknis</th>
+                  <td>Alamat IP, waktu akses, informasi perangkat/sistem operasi, log autentikasi, dan log keamanan yang diproses oleh infrastruktur kami.</td>
+                  <td>Terbentuk otomatis saat aplikasi terhubung ke layanan.</td>
+                  <td><span class="pill private">Terbatas</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Komunikasi</th>
+                  <td>Email verifikasi, email reset kata sandi, dan pesan yang kamu kirim kepada kami untuk bantuan atau permintaan privasi.</td>
+                  <td>Kamu dan sistem email.</td>
+                  <td><span class="pill private">Terbatas</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout red">
+            <span class="callout-icon" aria-hidden="true">!</span>
+            <div>
+              <strong>Kami tidak meminta data sensitif.</strong>
+              Aplikasi tidak meminta NIK, nomor kartu, nomor rekening, data kesehatan, atau
+              biometrik. Jangan memasukkan informasi tersebut ke kolom deskripsi produk,
+              nama toko, atau pesan bantuan.
+            </div>
+          </div>
+
+          <h3>Data yang tidak kami kumpulkan secara langsung</h3>
+          <p>
+            Aplikasi tidak menggunakan SDK iklan, SDK analitik perilaku, atau pelacak
+            lintas aplikasi. Kami juga tidak mengakses kontak, SMS, mikrofon, atau file
+            di perangkatmu di luar foto yang kamu pilih sendiri.
+          </p>
+        </section>
+
+        <section class="section" id="penggunaan" aria-labelledby="penggunaan-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">03</span>
+            <h2 id="penggunaan-title">Cara kami menggunakan data</h2>
+          </div>
+          <p>Kami menggunakan data hanya untuk menjalankan dan mengamankan layanan, yaitu:</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Tujuan pemrosesan data</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tujuan</th>
+                  <th scope="col">Data yang digunakan</th>
+                  <th scope="col">Penjelasan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Membuat &amp; mengelola akun</th>
+                  <td>Nama, email, nomor HP, peran, status verifikasi.</td>
+                  <td>Login, verifikasi email, pemulihan kata sandi, dan menampilkan profil.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Menjalankan pesanan</th>
+                  <td>Data pesanan, produk, toko, status pembayaran, token QR.</td>
+                  <td>Menghitung total, mengurangi stok, menampilkan nota, dan memvalidasi pengambilan di toko.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Menampilkan toko terdekat</th>
+                  <td>Lokasi perangkat (di memori) dan koordinat toko.</td>
+                  <td>Menghitung jarak dan mengurutkan produk berdasarkan kedekatan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mengelola toko &amp; katalog</th>
+                  <td>Profil toko, produk, foto, stok, jadwal.</td>
+                  <td>Mitra dapat memperbarui informasi; konsumen melihat katalog yang tersedia.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pembayaran &amp; nota</th>
+                  <td>Metode dan status pembayaran, total, rincian pesanan.</td>
+                  <td>Menampilkan QRIS atau instruksi tunai dan menyimpan status pembayaran.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bantuan &amp; permintaan privasi</th>
+                  <td>Data akun dan isi komunikasi.</td>
+                  <td>Menjawab pertanyaan, memverifikasi identitas, dan menindaklanjuti permintaan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Keamanan &amp; pencegahan penyalahgunaan</th>
+                  <td>Log autentikasi, alamat IP, data teknis.</td>
+                  <td>Mendeteksi akses tidak sah, menjaga integritas pesanan, dan menegakkan aturan akses.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Kepatuhan hukum</th>
+                  <td>Data yang relevan dengan permintaan yang sah.</td>
+                  <td>Memenuhi kewajiban hukum, menanggapi permintaan otoritas, atau menegakkan hak kami.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <span class="callout-icon" aria-hidden="true">i</span>
+            <div>
+              <strong>Kami tidak menggunakan datamu untuk iklan bertarget.</strong>
+              Kami tidak membangun profil iklan, tidak menjual data, dan tidak membagikan
+              data pribadi kepada broker data.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="dasar" aria-labelledby="dasar-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">04</span>
+            <h2 id="dasar-title">Dasar pemrosesan</h2>
+          </div>
+          <p>
+            Kami memproses data pribadi berdasarkan satu atau lebih dasar berikut, sesuai
+            hukum perlindungan data pribadi yang berlaku di Indonesia:
+          </p>
+          <div class="grid-2">
+            <div class="mini-card">
+              <strong>Persetujuan</strong>
+              <p>Untuk mengakses lokasi perangkat, kamera, dan foto yang kamu pilih. Kamu dapat menarik persetujuan kapan saja melalui pengaturan perangkat.</p>
+            </div>
+            <div class="mini-card">
+              <strong>Pelaksanaan perjanjian</strong>
+              <p>Untuk membuat akun, memproses pesanan, menampilkan nota, dan menyediakan fitur yang kamu minta.</p>
+            </div>
+            <div class="mini-card">
+              <strong>Kepentingan yang sah</strong>
+              <p>Untuk menjaga keamanan layanan, mencegah penipuan, dan meningkatkan keandalan aplikasi tanpa merugikan hakmu.</p>
+            </div>
+            <div class="mini-card">
+              <strong>Kewajiban hukum</strong>
+              <p>Untuk menyimpan atau mengungkapkan data bila diwajibkan oleh hukum yang berlaku atau permintaan otoritas yang sah.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="lokasi" aria-labelledby="lokasi-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">05</span>
+            <h2 id="lokasi-title">Lokasi dan jarak toko</h2>
+          </div>
+          <p class="lead">
+            Kenyangin meminta izin lokasi hanya agar kamu dapat melihat jarak ke toko.
+            Kami merancangnya supaya lokasi konsumen tetap berada di perangkatmu.
+          </p>
+
+          <h3>Jika kamu konsumen</h3>
+          <ul>
+            <li>Aplikasi meminta izin lokasi presisi (<em>fine location</em>) atau perkiraan (<em>coarse location</em>) saat kamu mengaktifkan fitur jarak.</li>
+            <li>Koordinatmu dipakai di memori perangkat untuk menghitung jarak ke koordinat toko dan mengurutkan produk terdekat.</li>
+            <li>Pembaruan lokasi dapat berjalan selama aplikasi terbuka, dengan filter perubahan sekitar 25 meter, agar jarak tetap akurat tanpa pembaruan berlebihan.</li>
+            <li><strong>Koordinat konsumen tidak dikirim ke database Kenyangin, tidak disimpan oleh Supabase, dan tidak ditampilkan kepada mitra toko.</strong></li>
+            <li>Jika izin ditolak, aplikasi tetap dapat digunakan; hanya fitur jarak dan urutan “terdekat” yang tidak tersedia. Kamu dapat mengaktifkan izin lewat Pengaturan Android.</li>
+          </ul>
+
+          <h3>Jika kamu mitra toko</h3>
+          <ul>
+            <li>Tombol “Gunakan lokasi saya” pada dialog koordinat mengambil posisi perangkat sekali untuk mengisi latitude dan longitude toko.</li>
+            <li>Koordinat toko <strong>disimpan di Supabase</strong> karena diperlukan untuk menampilkan lokasi toko, menghitung jarak konsumen, dan membuka peta.</li>
+            <li>Koordinat toko bersifat publik bagi pengguna aplikasi, sama seperti nama dan alamat toko. Jangan gunakan koordinat rumah pribadi jika kamu tidak ingin lokasi itu terlihat publik.</li>
+          </ul>
+
+          <div class="callout">
+            <span class="callout-icon" aria-hidden="true">⌖</span>
+            <div>
+              <strong>Kontrol ada di tanganmu.</strong>
+              Kamu dapat mencabut izin lokasi kapan saja melalui <em>Pengaturan Android → Aplikasi → Kenyangin → Izin → Lokasi</em>.
+              Mitra juga dapat memperbarui atau menghapus koordinat tokonya dari profil toko.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="kamera" aria-labelledby="kamera-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">06</span>
+            <h2 id="kamera-title">Kamera, foto &amp; kode QR</h2>
+          </div>
+
+          <h3>Pemindaian QR oleh mitra</h3>
+          <p>
+            Mitra memindai kode QR pada nota konsumen untuk memvalidasi pesanan. Bingkai
+            kamera diproses di perangkat untuk membaca kode; kami tidak merekam video,
+            tidak mengambil foto, dan tidak mengunggah bingkai kamera. Yang disimpan hanya
+            token QR dan perubahan status pesanan yang diperlukan.
+          </p>
+
+          <h3>Foto produk oleh mitra</h3>
+          <p>
+            Mitra dapat memilih foto dari galeri atau mengambil foto baru untuk produk.
+            Hanya foto yang dipilih yang diunggah, lalu disimpan di Supabase Storage dan
+            ditampilkan secara publik melalui URL foto produk. Foto produk bukan data
+            pribadi konsumen. Pastikan foto tidak memuat orang, dokumen, atau informasi
+            pribadi yang tidak perlu.
+          </p>
+
+          <div class="callout red">
+            <span class="callout-icon" aria-hidden="true">◉</span>
+            <div>
+              <strong>Izin kamera dan galeri bersifat opsional.</strong>
+              Menolak izin kamera tidak menghalangi konsumen memesan. Mitra yang menolak
+              izin kamera masih dapat mengelola produk tanpa foto, tetapi tidak dapat
+              memindai QR sampai izin diberikan.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="pembayaran" aria-labelledby="pembayaran-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">07</span>
+            <h2 id="pembayaran-title">Pembayaran</h2>
+          </div>
+          <p>
+            Kenyangin mendukung dua metode pembayaran: <strong>QRIS</strong> dan
+            <strong>tunai di kasir</strong>. Aplikasi menampilkan kode QRIS atau instruksi
+            pembayaran, lalu menyimpan metode dan status pembayaran pada pesanan.
+          </p>
+          <ul>
+            <li>Kami <strong>tidak</strong> meminta atau menyimpan nomor kartu, PIN, OTP, CVV, nomor rekening, atau kredensial perbankanmu.</li>
+            <li>Pembayaran QRIS diselesaikan di aplikasi bank atau dompet digitalmu. Pemrosesan di sana tunduk pada kebijakan privasi penyedia masing-masing.</li>
+            <li>Konfirmasi pembayaran dilakukan secara manual oleh mitra atau melalui pemeriksaan status. Aplikasi tidak bertindak sebagai penyelenggara jasa pembayaran.</li>
+            <li>Status pembayaran dan rincian pesanan disimpan agar nota, validasi pengambilan, dan riwayat transaksi berfungsi.</li>
+          </ul>
+          <div class="callout green">
+            <span class="callout-icon" aria-hidden="true">✓</span>
+            <div>
+              <strong>Jangan pernah mengirim PIN, OTP, atau kata sandi kepada siapa pun</strong>
+              melalui chat, email, atau kolom apa pun di aplikasi—termasuk kepada pihak yang
+              mengaku sebagai Kenyangin.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="berbagi" aria-labelledby="berbagi-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">08</span>
+            <h2 id="berbagi-title">Berbagi data</h2>
+          </div>
+          <p>Kami tidak menjual atau menyewakan data pribadi. Data hanya dibagikan dalam situasi berikut:</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Pihak yang dapat mengakses data dan tujuannya</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Pihak</th>
+                  <th scope="col">Data</th>
+                  <th scope="col">Tujuan &amp; batasan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Mitra toko terkait</th>
+                  <td>Nama konsumen, nomor HP, rincian pesanan, status pembayaran, token QR.</td>
+                  <td>Menyiapkan, memvalidasi, dan menyerahkan pesanan. Mitra hanya dapat melihat pesanan untuk tokonya sendiri.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Admin Kenyangin</th>
+                  <td>Data akun, toko, produk, pesanan, dan kategori.</td>
+                  <td>Operasional, dukungan, moderasi, dan keamanan platform. Akses admin dibatasi berdasarkan peran dan pemantauan operasional.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Supabase</th>
+                  <td>Seluruh data yang disimpan di database, autentikasi, dan penyimpanan foto.</td>
+                  <td>Penyedia infrastruktur (prosesor data). Supabase memproses data atas instruksi kami dan terikat kewajiban kontraktual serta teknis.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Google Maps</th>
+                  <td>Koordinat toko saat kamu menekan “Buka Peta”.</td>
+                  <td>Membuka lokasi di aplikasi peta. Setelah itu, pemrosesan tunduk pada kebijakan Google.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Otoritas yang berwenang</th>
+                  <td>Data yang diminta secara sah.</td>
+                  <td>Memenuhi hukum, proses hukum, atau melindungi hak, keamanan, dan pengguna.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pihak dalam transaksi bisnis</th>
+                  <td>Data yang relevan.</td>
+                  <td>Jika terjadi merger, akuisisi, atau pengalihan layanan, dengan tetap menghormati kebijakan ini.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Informasi yang bersifat publik</h3>
+          <p>
+            Nama toko, alamat, nomor WhatsApp, jam operasional, koordinat toko, serta
+            informasi produk (termasuk foto dan harga) dapat dilihat oleh pengguna lain.
+            Jangan mencantumkan informasi pribadi yang tidak ingin kamu publikasikan di
+            kolom tersebut.
+          </p>
+
+          <h3>Transfer data lintas negara</h3>
+          <p>
+            Supabase dapat memproses data di server yang berada di luar Indonesia. Jika
+            terjadi transfer lintas negara, kami mengandalkan pengaturan kontraktual dan
+            langkah pengamanan yang sesuai dengan hukum yang berlaku untuk melindungi data.
+          </p>
+        </section>
+
+        <section class="section" id="keamanan" aria-labelledby="keamanan-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">09</span>
+            <h2 id="keamanan-title">Penyimpanan &amp; keamanan</h2>
+          </div>
+          <p>
+            Data disimpan pada infrastruktur Supabase yang mencakup database PostgreSQL,
+            layanan autentikasi, dan penyimpanan objek untuk foto produk. Kami menerapkan
+            langkah teknis dan organisasi untuk melindungi data, antara lain:
+          </p>
+          <ul>
+            <li>Enkripsi data saat transit menggunakan koneksi TLS/HTTPS.</li>
+            <li><em>Row Level Security</em> (RLS) di database agar konsumen hanya membaca data miliknya dan mitra hanya membaca data tokonya.</li>
+            <li>Pembatasan akses berdasarkan peran, termasuk pemisahan akses admin dan fungsi khusus untuk mengubah peran pengguna.</li>
+            <li>Kata sandi ditangani oleh Supabase Auth dan tidak pernah dibaca atau disimpan dalam bentuk teks biasa oleh aplikasi.</li>
+            <li>Token sesi disimpan di penyimpanan lokal aplikasi pada perangkat; keluar dari akun akan menghapus sesi tersebut.</li>
+          </ul>
+
+          <h3>Berapa lama data disimpan?</h3>
+          <div class="table-wrap">
+            <table>
+              <caption>Masa simpan data</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Jenis data</th>
+                  <th scope="col">Masa simpan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Akun &amp; profil</th>
+                  <td>Selama akun aktif, ditambah waktu yang diperlukan untuk memproses permintaan penghapusan dan kewajiban hukum.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pesanan &amp; nota</th>
+                  <td>Selama akun aktif dan selama diperlukan untuk operasional, penyelesaian sengketa, serta kewajiban hukum. Setelah itu data dihapus atau dianonimkan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Foto produk</th>
+                  <td>Sampai foto diganti atau dihapus oleh mitra/admin, atau sampai toko/produk dihapus.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lokasi konsumen</th>
+                  <td>Tidak disimpan di server; hanya berada di memori perangkat selama fitur jarak digunakan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bingkai kamera QR</th>
+                  <td>Tidak direkam dan tidak disimpan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Komunikasi bantuan</th>
+                  <td>Selama diperlukan untuk menangani permintaan, lalu dihapus atau dianonimkan sesuai kebutuhan.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cadangan (backup)</th>
+                  <td>Terbatas pada siklus pencadangan penyedia infrastruktur; data lama akan terhapus mengikuti siklus tersebut.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            Tidak ada metode transmisi atau penyimpanan yang sepenuhnya bebas risiko. Jika
+            terjadi pelanggaran data pribadi yang berdampak pada kamu, kami akan mengambil
+            langkah mitigasi dan memberi pemberitahuan kepada pihak yang terdampak serta
+            otoritas yang berwenang sesuai hukum yang berlaku.
+          </p>
+        </section>
+
+        <section class="section" id="hak" aria-labelledby="hak-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">10</span>
+            <h2 id="hak-title">Hak kamu</h2>
+          </div>
+          <p>
+            Sebagai subjek data pribadi, kamu berhak mengendalikan datamu. Hak yang dapat
+            kamu gunakan meliputi:
+          </p>
+          <ul class="rights-list">
+            <li><strong>Mengakses dan memperoleh salinan</strong> data pribadi yang kami simpan tentangmu.</li>
+            <li><strong>Memperbaiki</strong> data yang tidak akurat atau tidak lengkap, misalnya nama atau nomor HP.</li>
+            <li><strong>Menghapus</strong> data atau akun, dengan catatan data tertentu mungkin tetap disimpan jika diwajibkan hukum atau diperlukan untuk menyelesaikan transaksi.</li>
+            <li><strong>Menarik persetujuan</strong> untuk lokasi, kamera, atau foto kapan saja melalui pengaturan perangkat.</li>
+            <li><strong>Membatasi atau menolak</strong> pemrosesan tertentu yang tidak diperlukan untuk layanan.</li>
+            <li><strong>Meminta portabilitas</strong> data dalam format yang wajar, bila berlaku.</li>
+            <li><strong>Mengajukan keberatan</strong> atas pemrosesan yang menurutmu merugikan hakmu.</li>
+            <li><strong>Mengadu</strong> kepada otoritas perlindungan data pribadi yang berwenang di Indonesia jika kamu tidak puas dengan penanganan kami.</li>
+          </ul>
+
+          <div class="callout">
+            <span class="callout-icon" aria-hidden="true">✉</span>
+            <div>
+              <strong>Cara mengajukan permintaan:</strong> hubungi kami melalui kontak di
+              bagian 12. Sertakan email akun dan jelaskan permintaanmu. Kami dapat meminta
+              verifikasi tambahan untuk memastikan permintaan benar-benar berasal dari
+              pemilik akun. Kami akan menindaklanjuti dalam waktu yang wajar dan paling
+              lambat sesuai ketentuan hukum yang berlaku.
+            </div>
+          </div>
+
+          <p>
+            Menghapus akun tidak otomatis menghapus pesanan yang masih aktif atau data
+            yang wajib kami simpan. Kami akan menjelaskan bagian mana yang dapat dihapus
+            dan mana yang harus dipertahankan saat permintaan diproses.
+          </p>
+        </section>
+
+        <section class="section" id="anak" aria-labelledby="anak-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">11</span>
+            <h2 id="anak-title">Anak &amp; perubahan kebijakan</h2>
+          </div>
+
+          <h3>Pengguna di bawah 18 tahun</h3>
+          <p>
+            Layanan Kenyangin ditujukan untuk pengguna berusia 18 tahun ke atas. Jika kamu
+            belum 18 tahun, gunakan layanan hanya dengan izin dan pendampingan orang tua
+            atau wali. Kami tidak dengan sengaja mengumpulkan data anak di bawah 18 tahun
+            tanpa persetujuan yang sah. Jika kamu mengetahui adanya data anak yang masuk
+            tanpa izin, hubungi kami agar dapat kami tinjau dan hapus.
+          </p>
+
+          <h3>Perubahan kebijakan</h3>
+          <p>
+            Kami dapat memperbarui kebijakan ini untuk mencerminkan perubahan fitur,
+            teknologi, atau hukum. Versi terbaru selalu tersedia di halaman ini dengan
+            tanggal berlaku yang diperbarui. Untuk perubahan material, kami akan memberi
+            pemberitahuan melalui aplikasi atau email sebelum perubahan berlaku. Dengan
+            tetap menggunakan layanan setelah tanggal berlaku, kamu dianggap menyetujui
+            kebijakan yang diperbarui.
+          </p>
+          <p>
+            Versi sebelumnya dapat diminta melalui kontak di bawah ini.
+          </p>
+        </section>
+
+        <section class="section" id="kontak" aria-labelledby="kontak-title">
+          <div class="section-head">
+            <span class="section-number" aria-hidden="true">12</span>
+            <h2 id="kontak-title">Kontak</h2>
+          </div>
+          <p>
+            Pertanyaan, keberatan, atau permintaan terkait data pribadi dapat disampaikan
+            kepada pengelola Kenyangin. Kami akan berusaha merespons dengan jelas dan
+            tepat waktu.
+          </p>
+
+          <div class="contact-card">
+            <div>
+              <h3>Hubungi tim privasi Kenyangin</h3>
+              <p>Untuk permintaan akses, koreksi, penghapusan, atau pertanyaan tentang kebijakan ini.</p>
+              <div class="contact-details">
+                <span>Email: <a href="mailto:elfitanput1904@gmail.com">elfitanput1904@gmail.com</a></span>
+                <span>Repositori: <a href="https://github.com/git-int/kenyangin" rel="noopener">github.com/git-int/kenyangin</a></span>
+              </div>
+            </div>
+            <a class="button" href="mailto:elfitanput1904@gmail.com?subject=Permintaan%20Privasi%20Kenyangin">Kirim email →</a>
+          </div>
+
+          <p>
+            Demi keamanan, jangan sertakan kata sandi, PIN, OTP, atau data pembayaran
+            sensitif dalam email. Jika kamu melaporkan masalah keamanan, kami akan
+            menindaklanjutinya secara terbatas dan rahasia.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">
+      <img src="assets/kenyangin-logo.jpg" alt="">
+      Kenyangin
+    </span>
+    <span>Kebijakan Privasi v1.0 · Berlaku 1 Desember 2026</span>
+    <nav class="footer-links" aria-label="Tautan footer">
+      <a href="#top">Kembali ke atas</a>
+      <a href="#data">Data</a>
+      <a href="#hak">Hak kamu</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </footer>
+</body>
+</html>
